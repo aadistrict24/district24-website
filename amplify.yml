@@ -20,4 +20,3 @@ frontend:
   cache:
     paths:
       - .npm/**/*
-s
