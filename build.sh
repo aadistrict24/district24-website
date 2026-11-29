@@ -8,10 +8,9 @@
 set -e
 
 DEPLOY="${1:-}"
-AMPLIFY_APP_ID="d2zcneygndvg6j"
-AMPLIFY_BRANCH="production"
+AMPLIFY_APP_ID="d9fltjfao713n"
+AMPLIFY_BRANCH="main"
 AWS_PROFILE="district24"
-#LOCAL_PORT="8080"
 LOCAL_PORT="80"
 NGINX_HTML="${NGINX_HTML:-/usr/local/nginx/html}"
 
