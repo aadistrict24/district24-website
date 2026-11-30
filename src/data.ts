@@ -45,6 +45,7 @@ export const NAV_GROUPS: NavItem[] = [
   { label: '164 and More',                   href: '/group-164' },
   { label: 'Saturday Step Meeting',          href: '/group-saturday-step' },
   { label: "Women's Big Book Meeting",       href: '/group-womens-big-book' },
+  { label: "Women's Spirituality Group",     href: '/group-womens-spirituality' },
 ];
 
 // ══════════════════════════════════════════════════════════════
@@ -102,7 +103,7 @@ export const MEETING_CODES: MeetingCode[] = [
   {ID: "code05", Value: "CC", Label: "Child Care Available"},
   {ID: "code06", Value: "DD", Label: "Dual Diagnosis"},
   {ID: "code07", Value: "G", Label: "Gay/Lesbian"},
-  {ID: "code08", Value: "W", Label: "Handicap Access"},
+  {ID: "code08", Value: "W", Label: "Wheelchair Accessible"},
   {ID: "code09", Value: "L", Label: "Ladies/Women"},
   {ID: "code10", Value: "M", Label: "Men's"},
   {ID: "code11", Value: "I", Label: "Native American"},
@@ -143,7 +144,7 @@ export const ALL_MEETINGS: Meeting[] = [
   {name: "Thiensville Thr Morning Big Book",id: "38460",day: "Thursday",time: "10:00 AM",location: "24 Hour Club",street: "153 Green Bay Rd",city: "Thiensville",state: "WI",zip: "53092",notes: "Big Book Meeting",codes: [  ],zoom_id: null,zoom_passcode: null,zoom_url: null,motm: null},
   {name: "Thr AM Gp 10:00 AM",id: "6883",day: "Thursday",time: "10:00 AM",location: "New Day Club",street: "11936 N Port Washington Rd",city: "Mequon",state: "WI",zip: "53092",notes: null,codes: [ "W" ],zoom_id: null,zoom_passcode: null,zoom_url: null,motm: null},
   {name: "Village Pointe Commons Thursday",id: "OZK-R5",day: "Thursday",time: "10:00 AM",location: "Village Pointe Commons",street: "1953 Wisconsin Ave",city: "Grafton",state: "WI",zip: "53024",notes: null,codes: [  ],zoom_id: null,zoom_passcode: null,zoom_url: null,motm: null},
-  {name: "Women's Spirituality AA Group",id: "37717",day: "Thursday",time: "1:00 PM",location: "New Day Club",street: "11936 N Port Washington Rd",city: "Mequon",state: "WI",zip: "53092",notes: "In-person only",codes: [ "L", "W" ],zoom_id: "8524 0858 537",zoom_passcode: "987654",zoom_url: "https://us06web.zoom.us/j/85240858537",motm: null},
+  {name: "Women's Spirituality AA Group",id: "37717",day: "Thursday",time: "1:00 PM",location: "New Day Club",street: "11936 N Port Washington Rd",city: "Mequon",state: "WI",zip: "53092",notes: "In-person only",codes: [ "L", "W" ],zoom_id: null,zoom_passcode: null,zoom_url: null,motm: null},
   {name: "Online Women's Spirituality AA Group",id: "37717",day: "Thursday",time: "1:00 PM",location: "Virtual",street: null,city: "Mequon",state: "WI",zip: "53092",notes: null,codes: [ "WB", "L" ],zoom_id: "852 4085 8537",zoom_passcode: "987654",zoom_url: "http://us06web.zoom.us/j/85240858537",motm: null},
   {name: "24 Hr Club Thr 5:30p Step/Topic",id: "OZK-R2",day: "Thursday",time: "5:30 PM",location: "24 Hour Club",street: "153 Green Bay Rd",city: "Thiensville",state: "WI",zip: "53092",notes: null,codes: [  ],zoom_id: null,zoom_passcode: null,zoom_url: null,motm: null},
   {name: "Thr 5:30 pm Topic",id: "OZK-R7",day: "Thursday",time: "5:30 PM",location: "New Day Club",street: "11936 N Port Washington Rd",city: "Mequon",state: "WI",zip: "53092",notes: null,codes: [ "W" ],zoom_id: null,zoom_passcode: null,zoom_url: null,motm: null},

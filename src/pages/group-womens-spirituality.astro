@@ -1,0 +1,47 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Card from '../components/Card.astro';
+import ExtLink from '../components/ExtLink.astro';
+---
+<BaseLayout
+  title="Women's Spirituality Group"
+  description="Women's Spirituality Group: an A.A. women's meeting Thursdays at 1:00 PM at New Day Club in Mequon, WI, with a separate meeting on Zoom."
+>
+  <div class="page">
+    <h1 class="page-h1">Women's Spirituality Group</h1>
+    <div class="two-col">
+      <Card title="📅 When"><p class="page-p semibold">Thursdays at 1:00 PM</p></Card>
+      <Card title="📍 Location">
+        <address class="address-block">New Day Club<br />11936 N Port Washington Rd<br />Mequon, WI 53092</address>
+      </Card>
+    </div>
+    <Card title="About This Meeting">
+      <p class="page-p">
+        Join us each Thursday for a supportive women's spirituality meeting. This meeting is in person only.
+        A separate online meeting is held on Zoom at the same time — see details below.
+      </p>
+      <p class="page-p">
+        Each week we share our experience, strength, and hope as we explore the spiritual principles of the program.
+        <strong>All women are welcome!</strong>
+      </p>
+      <p class="page-p text-sm text-muted">Women's Meeting · Wheelchair Accessible · Group ID: 000037717</p>
+    </Card>
+
+    <h2 class="page-h1 mt-lg">Online Women's Spirituality Group</h2>
+    <Card title="💻 Online Meeting">
+      <p class="page-p semibold">Thursdays at 1:00 PM</p>
+      <p class="page-p text-sm">A separate meeting held only on Zoom — not a hybrid of the in-person meeting.</p>
+    </Card>
+    <div class="two-col">
+      <Card title="📹 Current Zoom Info">
+        <ExtLink href="https://us06web.zoom.us/j/85240858537">Join Zoom Meeting</ExtLink>
+        <p class="page-p text-sm mt-sm">ID: 852 4085 8537 · Passcode: 987654</p>
+      </Card>
+      <Card title="📹 Future Zoom Info">
+        <p class="page-p semibold">Starting Thursday, December 10, 2026</p>
+        <ExtLink href="https://us06web.zoom.us/j/89448754235?pwd=uOj7bjtGSICDH0nsWUC5G92P42jLWa.1">Join Zoom Meeting</ExtLink>
+        <p class="page-p text-sm mt-sm">ID: 894 4875 4235 · Passcode: District24</p>
+      </Card>
+    </div>
+  </div>
+</BaseLayout>

@@ -117,6 +117,7 @@ main  { flex: 1; background: var(--color-off-white); }
 .mt-xs    { margin-top: 0.25rem; }
 .mt-sm    { margin-top: 0.5rem; }
 .mt-md    { margin-top: 0.75rem; }
+.mt-lg    { margin-top: 2rem; }
 .d-inline { display: inline; }
 
 /* ══════════════════════════════════════════════════════════════
